@@ -1,0 +1,86 @@
+/*  Planner page (works together with style1.css)  */
+.planner-box {
+    background-color: white;
+    padding: 28px 32px;
+    margin: 24px 0;
+}
+
+blockquote {
+    margin: 0 0 8px;
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+}
+
+/*  Form  */
+form label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="number"],
+form select,
+form textarea {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 8px;
+    font-size: 1rem;
+    border: 2px solid rgb(20, 33, 61);
+}
+
+#filter {
+    padding: 8px;
+    font-size: 1rem;
+}
+
+button,
+input[type="submit"] {
+    background-color: rgb(20, 33, 61);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 16px;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: rgb(240, 192, 64);
+    color: rgb(20, 33, 61);
+}
+
+#formMessage {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/*  Plan list  */
+#planList {
+    list-style: none;
+    padding: 0;
+}
+
+#planList li {
+    background-color: rgb(255, 235, 242);
+    padding: 16px 20px;
+    margin: 12px 0;
+}
+
+#planList li p {
+    margin: 6px 0 0;
+}
+
+#planList li button {
+    margin-top: 10px;
+    padding: 6px 14px;
+}
+
+/*  Responsive  */
+@media (max-width: 700px) {
+    .planner-box {
+        padding: 20px;
+    }
+}
