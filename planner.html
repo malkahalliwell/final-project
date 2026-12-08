@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milan Trip Planner | Malka</title>
+    <link rel="stylesheet" href="style/style1.css">
+    <link rel="stylesheet" href="style/planner.css">
+</head>
+<body>
+    <header>
+        <h1>Milan Trip Planner</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="malka.html">Milan</a>
+            <a href="julie.html">Norway</a>
+            <a href="ben.html">Yellowstone</a>
+            <a href="planner.html">Planner</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="planner-box">
+            <h2>Travel Tip</h2>
+            <blockquote id="tipText">Loading...</blockquote>
+            <p id="tipCategory"></p>
+            <button id="newTipBtn">Show Another Tip</button>
+        </section>
+
+        <section class="planner-box">
+            <h2>Add to Your Plan</h2>
+            <form id="plannerForm">
+                <label for="activity">Activity:</label>
+                <input type="text" id="activity" placeholder="Example: See The Last Supper">
+
+                <label for="category">Category:</label>
+                <select id="category">
+                    <option value="">Pick one</option>
+                    <option>Art</option>
+                    <option>Food</option>
+                    <option>Fashion</option>
+                    <option>Day Trip</option>
+                </select>
+
+                <label for="day">Day of your trip (1 to 14):</label>
+                <input type="number" id="day">
+
+                <label for="notes">Notes (optional):</label>
+                <textarea id="notes" rows="3"></textarea>
+
+                <br>
+                <input type="submit" value="Add to Plan">
+                <p id="formMessage"></p>
+            </form>
+        </section>
+
+        <section class="planner-box">
+            <h2>My Plan</h2>
+            <label for="filter">Show:</label>
+            <select id="filter">
+                <option>All</option>
+                <option>Art</option>
+                <option>Food</option>
+                <option>Fashion</option>
+                <option>Day Trip</option>
+            </select>
+            <p id="planCount"></p>
+            <ul id="planList"></ul>
+            <button id="clearBtn">Clear Plan</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Malka | <a href="index.html">Back to Home</a></p>
+    </footer>
+
+    <script src="planner.js"></script>
+</body>
+</html>
