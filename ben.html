@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yellowstone National Park</title>
+    <link rel="stylesheet" href="style/style3.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="malka.html">Milan</a>
+            <a href="julie.html">Norway</a>
+            <a href="ben.html">Yellowstone</a>
+            <a href="planner.html">Planner</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1> Travel Destination: <a href="https://www.nps.gov/yell/">Yellowstone National Park</a> </h1>
+        <h2> Yellowstone National Park is a great destination, home to lots of natural beauty and wildlife, and is great for those
+        who enjoy the outdoors. </h2>
+   
+        <h2>  It is one of my favorite places I have traveled to in the United States. I visited in August/September of 2021
+        and experienced a lot. This page is dedicated to why I love Yellowstone, and what makes it such a great destination.
+        </h2>
+
+        <img src="images/IMG_6883.jpg" alt="Yellowstone National Park" width="600" height="400"> 
+
+
+        <h2> Why I Love Yellowstone: </h2>
+        <p> Yellowstone is a large national park that offers lots of unique geological features and diverse wildlife, with a comfortable balance of activities for all types of visitors.
+            I love the fact that Yellowstone is a place where you can see wildlife in their natural habitat, go on great hikes, and see some interesting natural oddities that you can't find anywhere else.
+            It definitely feels like a  getaway, because there is so much open space and so many things to do, that you can really feel like you are much more isolated than going on a trip to a busy city.
+
+        </p>
+            
+        <h2> Top Sights to See: </h2>
+
+        <h3> Grand Canyon of the Yellowstone </h3>
+        <p> The Grand Canyon of the Yellowstone is a must-see when visiting Yellowstone National Park. It is a large canyon that is over 20 miles long and up to 1,200 feet deep. The canyon is home to several waterfalls, including the famous Lower Falls, which is one of the most photographed waterfalls in the park. There are several viewpoints along the canyon that offer great views. </p>
+        <img src="images/PXL_20210831_223225063_Original.jpg" alt="Grand Canyon of the Yellowstone" width="600" height="400">
+
+        <h3> Old Faithful </h3>
+        <p> Old Faithful is a geyser in Yellowstone National Park that erupts approximately every 90 minutes. It is one of the most popular attractions in the park and offers a unique opportunity to witness the power of nature, as the geyser shoots 150+ feet into the air. </p>
+        <img src="images/931BDE58-7A35-4432-9E69-FCC26DFB698B_Original.jpg" alt="Old Faithful" width="600" height="800">
+
+        <h3> Grand Prismatic Spring </h3>
+        <p> The Grand Prismatic Spring is the largest hot spring in the United States and one of the most iconic features of Yellowstone National Park. It is known for its vibrant colors, which are caused by different types of bacteria that live in the water. The spring is approximately 120 feet deep and 300 feet wide. </p>
+        <img src="images/IMG_1978_Original.JPG" alt="Grand Prismatic Spring" width="600" height="800">
+
+        <h2> My Favorite Animals In Yellowstone! </h2>
+
+        <p>Use this checklist to check off the animals you've spotted!</p>
+
+        <input type="checkbox" class="animal" value="Bison" onchange="saveChecklist()"> Bison <br>
+        <input type="checkbox" class="animal" value="Elk" onchange="saveChecklist()"> Elk <br>
+        <input type="checkbox" class="animal" value="Bears" onchange="saveChecklist()"> Bears <br>
+        <input type="checkbox" class="animal" value="Wolves" onchange="saveChecklist()"> Wolves <br>
+        <input type="checkbox" class="animal" value="Moose" onchange="saveChecklist()"> Moose <br>
+
+        <p id="spottedCount"></p>
+
+        <img src="images/IMG_2053_Original.jpg" alt="Bison" width="600" height="800">
+
+        <h2>Things to Do</h2>
+        <table>
+            <tr>
+                <th>Activity</th>
+                <th>Where</th>
+            </tr>
+            <tr>
+                <td>Hiking</td>
+                <td>Fairy Falls Trail</td>
+            </tr>
+            <tr>
+                <td>Camping</td>
+                <td>Madison Campground</td>
+            </tr>
+            <tr>
+                <td>Wildlife Viewing</td>
+                <td>Lamar Valley</td>
+            </tr>
+            <tr>
+                <td>Geyser Viewing</td>
+                <td>Upper Geyser Basin</td>
+            </tr>
+            <tr>
+                <td>Fishing</td>
+                <td>Yellowstone Lake</td>
+            </tr>
+        </table>
+
+        <h2>If you have been to Yellowstone already, what did you like most?</h2>
+        <form id="visitForm">
+            <label for="visitorName">Your name:</label>
+            <input type="text" id="visitorName">
+            <br><br>
+            <label for="favSight">Favorite sight:</label>
+            <select id="favSight">
+                <option value="">Pick one</option>
+                <option>Old Faithful</option>
+                <option>Grand Prismatic Spring</option>
+                <option>Grand Canyon of the Yellowstone</option>
+            </select>
+            <br><br>
+            <label for="favActivity">Favorite activity:</label>
+            <select id="favActivity">
+                <option value="">Pick one</option>
+                <option>Hiking</option>
+                <option>Camping</option>
+                <option>Wildlife Viewing</option>
+                <option>Geyser Viewing</option>
+                <option>Fishing</option>
+            </select>
+            <br><br>
+            <input type="submit" value="Submit">
+        </form>
+        <p id="formMessage"></p>
+
+        <h1> Thank You for Visiting my Page!</h1>
+        <img src="images/IMG_2058_Original.JPG" alt="Yellowstone National Park" width="600" height="800">
+    </main>
+
+    <footer>
+        <p> Ben Calupca's Yellowstone Page </p>
+    </footer>
+
+    <script src="ben.js"></script>
+</body>
+</html>

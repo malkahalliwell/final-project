@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciao Milano | Malka</title>
+    <link rel="stylesheet" href="style/style1.css">
+</head>
+<body>
+    <header>
+        <h1>Ciao Milano!</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="malka.html">Milan</a>
+            <a href="julie.html">Norway</a>
+            <a href="ben.html">Yellowstone</a>
+            <a href="planner.html">Planner</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="photo-row">
+            <img src="images/duomo.jpeg" alt="Duomo di Milano">
+            <img src="images/heading1.jpeg" alt="Main street in Milan">
+            <img src="images/heading2.jpeg" alt="Park in Milan">
+        </div>
+        <p class="plan-status">Items in your plan: <span id="planTotal">0</span> | <a href="planner.html">View my plan</a></p>
+        <section class="why-milan">
+            <h2>Why I love Milan</h2>
+            <p>
+                This summer I got to spend 2 months living and working in Milan. 
+                It is a fabulous city with so much to see and do. 
+                Here are some highlights for when you visit!
+            </p>
+        </section>
+
+        <section class="things-to-do">
+            <h2>What to do in Milan</h2>
+
+            <article class="fashion">
+                <h3>Fashion</h3>
+                <p>
+                    If you love fashion, Milan is the place to be!
+                    It is one of the fashion capitals of the world and has many high-end shopping districts.
+                    You can find everything from designer boutiques to vintage shops.
+                </p>
+
+                <h4>The Galleria Vittorio Emanuele II</h4>
+                <p>
+                    The Galleria Vittorio Emanuele II is a beautiful shopping mall in Milan.
+                    It is one of the oldest shopping malls in the world and is home to many luxury brands.
+                    The architecture is stunning, with a glass ceiling and intricate mosaics on the floor.
+                </p>
+
+                <div class="photo-row two">
+                    <img src="images/galleria1.jpeg" alt="Galleria Vittorio Emanuele II">
+                    <img src="images/galleria2.jpeg" alt="Galleria Vittorio Emanuele II ceiling and mosaic floor">
+                </div>
+
+                <p>The Galleria includes global high-end fashion brands, Italian designers and boutiques</p>
+                <button class="add-plan" data-activity="Visit the Galleria Vittorio Emanuele II" data-category="Fashion">Add to My Plan</button>
+
+                <div class="brand-columns">
+
+                    <div class="brand-column">
+                        <h5>Global High Fashion</h5>
+                        <ul>
+                            <li>Louis Vuitton</li>
+                            <li>Chanel</li>
+                            <li>Dior</li>
+                            <li>Chloé</li>
+                        </ul>
+                    </div>
+
+                    <div class="brand-column">
+                        <h5>Italian Designers</h5>
+                        <ul>
+                            <li>Prada</li>
+                            <li>Gucci</li>
+                            <li>Fendi</li>
+                            <li>Armani</li>
+                        </ul>
+                    </div>
+
+                    <div class="brand-column">
+                        <h5>Boutiques</h5>
+                        <ul>
+                            <li>Borsalino</li>
+                            <li>Cadè</li>
+                            <li>Luisa Spagnoli</li>
+                            <li>Bernasconi Argenteria</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </article>
+
+            <article class="art">
+                <h3>Art</h3>
+                <p>
+                    Milan has something for every kind of art lover, from old masterpieces to modern art.
+                    You can spend a whole day going from one museum to the next.
+                </p>
+
+                <h4>Classical Art</h4>
+                <p>
+                    Milan is home to some of the most famous art in the world.
+                    You can go see The Last Supper, painted by Leonardo da Vinci.
+                    It is on a wall in the Santa Maria delle Grazie church and tickets sell out fast,
+                    so book them well before your trip!
+                </p>
+                <button class="add-plan" data-activity="See The Last Supper" data-category="Art">Add to My Plan</button>
+
+                <h4>Modern Art</h4>
+                <p>
+                    If you prefer modern art, Milan has plenty of galleries and museums with new exhibits all the time.
+                    To see what is on right now, check out
+                    <a href="https://myartguides.com/exhibitions/milan/">this list of current exhibitions in Milan</a>.
+                </p>
+                <button class="add-plan" data-activity="See a modern art exhibition" data-category="Art">Add to My Plan</button>
+            </article>
+
+            <article class="food">
+                <h3>Food</h3>
+                <p>
+                    Milan has amazing food, and you can eat well at every meal.
+                    Pasta, pizza, pastries and gelato are everywhere, and there are some local dishes you have to try.
+                </p>
+
+                <h4>Classic Milanese Dishes</h4>
+                <ul>
+                    <li>Risotto alla Milanese: a creamy rice dish made with saffron <button class="add-plan" data-activity="Try Risotto alla Milanese" data-category="Food">Add to My Plan</button></li>
+                    <li>Cotoletta alla Milanese: a breaded and fried veal cutlet <button class="add-plan" data-activity="Try Cotoletta alla Milanese" data-category="Food">Add to My Plan</button></li>
+                    <li>Ossobuco: slow-cooked veal shank, often served with risotto <button class="add-plan" data-activity="Try Ossobuco" data-category="Food">Add to My Plan</button></li>
+                    <li>Panettone: a sweet bread that started in Milan, especially popular at Christmas <button class="add-plan" data-activity="Try Panettone" data-category="Food">Add to My Plan</button></li>
+                </ul>
+
+                <div class="photo-row two">
+                    <img src="images/pasta.jpeg" alt="Plate of pasta in Milan">
+                    <img src="images/pizza.jpeg" alt="Pizza in Milan">
+                </div>
+
+                <h4>Gluten Free in Milan</h4>
+                <p>
+                    I am celiac, and Milan was easy to eat in!
+                    There are tons of gluten free options, including pasta, pizza and desserts.
+                    Most restaurants know what celiac means and take it seriously, but it is still a good idea
+                    to tell your server about it when you order.
+                </p>
+
+                <h4>Pastries and Gelato</h4>
+                <p>
+                    Stop by a pasticceria (pastry shop) for something sweet, and end the day with gelato.
+                    You will find a gelateria on almost every street.
+                </p>
+
+                <div class="photo-row two">
+                    <img src="images/pastery.jpeg" alt="Pastries at a pasticceria in Milan">
+                    <img src="images/gelato.jpeg" alt="Gelato in Milan">
+                </div>
+            </article>
+
+            <article class="nearby">
+                <h3>Nearby Travel</h3>
+                <p>
+                    Milan is really well located for exploring northern Italy.
+                    You can get to mountains, lakes, big cities and the seaside without going very far.
+                    Here are some of my favorite trips from Milan.
+                </p>
+
+                <h4>Places at a Glance</h4>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Place</th>
+                            <th>Region</th>
+                            <th>What it is like</th>
+                            <th>Plan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>The Alps</td>
+                            <td>Northern Italy</td>
+                            <td>Snowy mountains, hiking in the summer and skiing in the winter</td>
+                            <td><button class="add-plan" data-activity="Day trip to The Alps" data-category="Day Trip">Add to My Plan</button></td>
+                        </tr>
+                        <tr>
+                            <td>Lake Como</td>
+                            <td>Lombardy</td>
+                            <td>A beautiful lake surrounded by mountains, with small towns, villas and boat rides</td>
+                            <td><button class="add-plan" data-activity="Day trip to Lake Como" data-category="Day Trip">Add to My Plan</button></td>
+                        </tr>
+                        <tr>
+                            <td>Florence</td>
+                            <td>Tuscany</td>
+                            <td>A Renaissance city full of art, architecture and great food</td>
+                            <td><button class="add-plan" data-activity="Day trip to Florence" data-category="Day Trip">Add to My Plan</button></td>
+                        </tr>
+                        <tr>
+                            <td>Camogli and Portofino</td>
+                            <td>Liguria</td>
+                            <td>Colorful seaside villages on the Italian Riviera, with harbors and ocean views</td>
+                            <td><button class="add-plan" data-activity="Day trip to Camogli and Portofino" data-category="Day Trip">Add to My Plan</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>The Alps</h4>
+                <div class="photo-row">
+                    <img src="images/alps1.jpeg" alt="The Alps">
+                    <img src="images/alps2.jpeg" alt="The Alps">
+                    <img src="images/alps3.jpeg" alt="The Alps">
+                </div>
+                <div class="photo-row">
+                    <img src="images/alps4.jpeg" alt="The Alps">
+                    <img src="images/alps5.jpeg" alt="The Alps">
+                    <img src="images/alps6.jpeg" alt="The Alps">
+                </div>
+
+                <h4>Camogli and Portofino</h4>
+                <div class="photo-row">
+                    <img src="images/camogli1.jpeg" alt="Camogli">
+                    <img src="images/camogli2.jpeg" alt="Camogli">
+                    <img src="images/camogli3.jpeg" alt="Camogli">
+                </div>
+                <div class="photo-row">
+                    <img src="images/camogli4.jpeg" alt="Camogli">
+                    <img src="images/camogli5.jpeg" alt="Camogli">
+                    <img src="images/camogli6.jpeg" alt="Camogli">
+                </div>
+
+                <h4>Florence</h4>
+                <div class="photo-row">
+                    <img src="images/florence1.jpeg" alt="Florence">
+                    <img src="images/florence2.jpeg" alt="Florence">
+                    <img src="images/florence3.jpeg" alt="Florence">
+                </div>
+                <div class="photo-row">
+                    <img src="images/florence4.jpeg" alt="Florence">
+                    <img src="images/florence5.jpeg" alt="Florence">
+                    <img src="images/florence6.jpeg" alt="Florence">
+                </div>
+
+                <h4>Lake Como</h4>
+                <div class="photo-row">
+                    <img src="images/como1.jpeg" alt="Lake Como">
+                    <img src="images/como2.jpeg" alt="Lake Como">
+                    <img src="images/como3.jpeg" alt="Lake Como">
+                </div>
+                <div class="photo-row">
+                    <img src="images/como4.jpeg" alt="Lake Como">
+                    <img src="images/como5.jpeg" alt="Lake Como">
+                    <img src="images/como6.jpeg" alt="Lake Como">
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Malka | <a href="index.html">Back to Home</a></p>
+    </footer>
+    <script src="milan.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style2.css">
+    <title>Norway</title>
+</head>
+<body>
+    <nav>
+            <a href="index.html">Home</a>
+            <a href="malka.html">Milan</a>
+            <a href="julie.html">Norway</a>
+            <a href="ben.html">Yellowstone</a>
+            <a href="planner.html">Planner</a>
+    </nav>
+    <h1>Norway</h1>
+    <div class="flexbox-container">
+        <div id="box1" class="box-common">
+            <h2>About</h2>
+            <p>
+                Norway is a place filled with beautiful fjords, mountains, and 
+                vibrant blue water. It has a unique cultural connection to vikings, trolls
+                and the maritime industry. Many people visit Norway in an attempt to see the
+                Northern Lights. Beyond this astral phenomenon, Norway has plenty of unique
+                architecture and art. Popular cities to visit in Norway include 
+                Oslo, Bergen, Trondheim, Stavanger, Kristiansand, and the Lofoten islands. 
+            </p>
+        </div>
+        <div id="box2" class="box-common">
+            <h2>Places to Visit</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Location</th>
+                        <th>Description</th>
+                        <th>Interested</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Briksdal Glacier</td>
+                        <td>Stryn, Vestland</td>
+                        <td>A scenic hike to the Jostedalsbreen glacier, one of the biggest in Europe</td>
+                        <td><button id="briksdalButton" onclick="toggleInterested('Briksdal Glacier', 'briksdalButton')">☆</button></td>
+                    </tr>
+                    <tr>
+                        <td>Pulpit Rock</td>
+                        <td>Lysefjord</td>
+                        <td>Hike that offers a spectacular view of Lysefjord, fjords with brilliant blue water and mountainous cliffs.</td>
+                        <td><button id="pulpitButton" onclick="toggleInterested('Pulpit Rock', 'pulpitButton')">☆</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dyreparken</td>
+                        <td>Kristiansand</td>
+                        <td>An zoo and amusement park with a variety of animals and attractions like a thrilling alpine coaster</td>
+                        <td><button id="dyreparkenButton" onclick="toggleInterested('Dyreparken', 'dyreparkenButton')">☆</button></td>
+                    </tr>
+                    <tr>
+                        <td>Bryggen</td>
+                        <td>Bergen</td>
+                        <td>A UNESCO architectural heritage site in the city of Bergen with brightly colored houses on the wharf</td>
+                        <td><button id="bryggenButton" onclick="toggleInterested('Bryggen', 'bryggenButton')">☆</button></td>
+                    </tr>
+                    <tr>
+                        <td>Norsk Folkemuseum</td>
+                        <td>Oslo</td>
+                        <td>A history museum in the capital of Norway with artifacts and culture from all across the country</td>
+                        <td><button id="norskFolkemuseumButton" onclick="toggleInterested('Norsk Folkemuseum', 'norskFolkemuseumButton')">☆</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <button onclick="surpriseMe()">Surprise Me!</button>
+        <p id="surpriseLocation"></p>
+        <div id="interestedSection" class="box-common">
+            <h2>Interested Places</h2>
+            <button onclick="showInterested()">Show Interested Places</button>
+            <p id="interestedList">No Interested Places yet.</p>
+        </div>
+        <div id="box5" class="box-common">
+            <h2>Norway Travel Interest Survey</h2>
+            <form>
+                <!--Form question asking for name-->
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                <!--Form radio buttons -->
+                <p>Have you visited Norway before?</p>
+                <input type="radio" name="visited" value="yes"> Yes
+                <input type="radio" name="visited" value="no"> No
+                <br>
+                <!--Form Question about preferred activities using checkbox-->
+                <p>Which activities or sites would you be interested in?</p>
+                <input type="checkbox" value="Hikes"> Hikes
+                <input type="checkbox" value="Museums"> Museums
+                <input type="checkbox" value="Wildlife"> Wildlife
+                <input type="checkbox" value="Glaciers">Glaciers
+                <input type="checkbox" value="National Parks"> National Parks
+                <input type="checkbox" value="Fjords"> Fjords
+                <br><br>
+                <!--Form Question using dropdown-->
+                <label for="preferred">Preferred Norway Destination: </label>
+                <select id="preferred" name="preferred">
+                    <option value="">Select a destination</option>
+                    <option>Briksdal Glacier</option>
+                    <option>Pulpit Rock</option>
+                    <option>Dyreparken</option>
+                    <option>Bryggen</option>
+                    <option>Norsk Folkemuseum</option>
+                    <option>Other</option>
+                </select>
+                <!--Button to submit the form-->
+                <br><br>
+                <input type="submit" value="Submit Survey">
+            </form>
+            <p id="surveyFeedback"></p>
+        </div>
+        <div id="box3"  class="box-common">
+            <h2>Images</h2>
+                <img src="images/IMG_0017.jpg" width = "400" alt="Picture of Norweigan Fjord">
+                <img src="images/IMG_0028.jpg" width = "400" alt="Picture of Norweigan Fjord">
+                <img src="images/IMG_0043.jpg" width = "400" alt="Picture of Norweigan Fjord">
+                <img src="images/IMG_0118.jpg" width = "400" alt="Picture of Hike to Briksdal Glacier">
+                <img src="images/IMG_0150.jpg" width = "400" alt="Picture of Hike to Briksdal Glacier">
+                <img src="images/IMG_0309.jpg" width = "400" alt="Picture of Norweigan Fjord">
+                <img src="images/IMG_0456.jpg" width = "400" alt="Picture of Flamingos at Dyreparken Zoo">
+                <img src="images/IMG_9880.jpg" width = "400" alt="Picture of a Norweigan Bridge">
+                <img src="images/IMG_0298.jpg" width = "400" alt="Picture of a small Waterfall">
+        </div>
+        <div id = "box4" class="box-common">
+            <h2>Additional Resources</h2>
+            <p>
+                To learn more about Norway or traveling to Norway,
+                visit any of these links:
+                <br>
+                <a href = "https://www.visitnorway.com">Visit Norway</a>
+                <a href = "https://www.nordicvisitor.com">Nordic Visitor</a>
+                <a href = "https://www.tripadvisor.com">Trip Advisor</a>
+                <a href = "https://travel.state.gov/en/international-travel/travel-advisories/norway.html">Travel</a>
+            </p>
+        </div>
+    </div>
+    <script src="julie.js"></script>
+</body>
+</html>
