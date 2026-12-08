@@ -130,3 +130,5 @@ function surpriseMe() {
     "<br><button id='star' onclick=\"toggleInterested('" + places[randomIndex] + "', 'star')\">☆</button>" +
     "<br><a href='" + links[randomIndex] + "'>Learn More</a>";
 }
+
+document.getElementById("surveyFeedback").textContent="Thank you for your interest! Visit the websites provided for more information.";
